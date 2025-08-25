@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MicroSom - Micro Investment Platform Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-primary-600">MicroSom</h1>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                        <a href="#" class="text-gray-900 hover:text-primary-600 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#" class="text-gray-500 hover:text-primary-600 px-3 py-2 text-sm font-medium">Dashboard</a>
+                        <a href="#" class="text-gray-500 hover:text-primary-600 px-3 py-2 text-sm font-medium">Teams</a>
+                        <a href="#" class="text-gray-500 hover:text-primary-600 px-3 py-2 text-sm font-medium">Protocols</a>
+                        <a href="#" class="text-gray-500 hover:text-primary-600 px-3 py-2 text-sm font-medium">Profile</a>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <button id="connectWallet" class="bg-primary-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-700 transition-colors">
+                        Connect Wallet
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-br from-primary-50 to-blue-100 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                    Micro Investments,
+                    <span class="text-primary-600">Macro Returns</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                    Start your DeFi journey with as little as $1. Join investment teams, optimize yields, and grow your portfolio on the Somnia blockchain.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary-600 text-white px-8 py-3 rounded-lg text-lg font-medium hover:bg-primary-700 transition-colors">
+                        Start Investing
+                    </button>
+                    <button class="border border-primary-600 text-primary-600 px-8 py-3 rounded-lg text-lg font-medium hover:bg-primary-50 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-primary-600 mb-2">$2.4M+</div>
+                    <div class="text-gray-600">Total Value Locked</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-primary-600 mb-2">15.2%</div>
+                    <div class="text-gray-600">Average APR</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-primary-600 mb-2">1,250+</div>
+                    <div class="text-gray-600">Active Users</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-primary-600 mb-2">5</div>
+                    <div class="text-gray-600">DeFi Protocols</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose MicroSom?</h2>
+                <p class="text-xl text-gray-600">Built for the next generation of DeFi investors</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Micro Investments</h3>
+                    <p class="text-gray-600">Start with just $1 and gradually build your DeFi portfolio without large capital requirements.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Team Investing</h3>
+                    <p class="text-gray-600">Join investment teams to pool resources, share strategies, and achieve better returns together.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Optimized Yields</h3>
+                    <p class="text-gray-600">Automated yield optimization across multiple DeFi protocols to maximize your returns.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Protocols Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Supported Protocols</h2>
+                <p class="text-xl text-gray-600">Diversify across top DeFi protocols</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900">SomniaSwap LP</h3>
+                        <span class="text-sm bg-blue-100 text-blue-700 px-2 py-1 rounded">DEX</span>
+                    </div>
+                    <div class="text-2xl font-bold text-green-600 mb-2">12.5% APR</div>
+                    <p class="text-gray-600 text-sm mb-4">Provide liquidity and earn trading fees plus rewards.</p>
+                    <div class="text-sm text-gray-500">
+                        <div>TVL: $2.4M</div>
+                        <div>Risk: Medium</div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900">SomniaLend</h3>
+                        <span class="text-sm bg-green-100 text-green-700 px-2 py-1 rounded">Lending</span>
+                    </div>
+                    <div class="text-2xl font-bold text-green-600 mb-2">8.3% APR</div>
+                    <p class="text-gray-600 text-sm mb-4">Supply assets and earn interest from borrowers.</p>
+                    <div class="text-sm text-gray-500">
+                        <div>TVL: $1.8M</div>
+                        <div>Risk: Low</div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900">Yield Farm Alpha</h3>
+                        <span class="text-sm bg-purple-100 text-purple-700 px-2 py-1 rounded">Farming</span>
+                    </div>
+                    <div class="text-2xl font-bold text-green-600 mb-2">24.7% APR</div>
+                    <p class="text-gray-600 text-sm mb-4">High-yield farming with automated management.</p>
+                    <div class="text-sm text-gray-500">
+                        <div>TVL: $850K</div>
+                        <div>Risk: High</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-primary-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Ready to Start Your DeFi Journey?</h2>
+            <p class="text-xl text-primary-100 mb-8">Join thousands of investors already earning with MicroSom</p>
+            <button class="bg-white text-primary-600 px-8 py-3 rounded-lg text-lg font-medium hover:bg-gray-100 transition-colors">
+                Get Started Now
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">MicroSom</h3>
+                    <p class="text-gray-400">Micro investments, macro returns on the Somnia blockchain.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Platform</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white">Protocols</a></li>
+                        <li><a href="#" class="hover:text-white">Teams</a></li>
+                        <li><a href="#" class="hover:text-white">Analytics</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white">API</a></li>
+                        <li><a href="#" class="hover:text-white">Security</a></li>
+                        <li><a href="#" class="hover:text-white">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Discord</a></li>
+                        <li><a href="#" class="hover:text-white">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white">Telegram</a></li>
+                        <li><a href="#" class="hover:text-white">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 MicroSom. Built with ❤️ for the Somnia ecosystem.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple wallet connection simulation
+        document.getElementById('connectWallet').addEventListener('click', function() {
+            const button = this;
+            button.textContent = 'Connecting...';
+            button.disabled = true;
+            
+            setTimeout(() => {
+                button.textContent = '0x1234...5678';
+                button.classList.remove('bg-primary-600', 'hover:bg-primary-700');
+                button.classList.add('bg-green-600', 'hover:bg-green-700');
+                
+                // Show success message
+                const message = document.createElement('div');
+                message.className = 'fixed top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-lg shadow-lg z-50';
+                message.textContent = 'Wallet connected successfully!';
+                document.body.appendChild(message);
+                
+                setTimeout(() => {
+                    message.remove();
+                }, 3000);
+            }, 2000);
+        });
+
+        // Add some interactive animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate stats on scroll
+            const stats = document.querySelectorAll('.text-3xl.font-bold.text-primary-600');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.transform = 'scale(1.1)';
+                        entry.target.style.transition = 'transform 0.3s ease';
+                        setTimeout(() => {
+                            entry.target.style.transform = 'scale(1)';
+                        }, 300);
+                    }
+                });
+            });
+            
+            stats.forEach(stat => observer.observe(stat));
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "name": "microsom-somnia-defi",
+  "version": "1.0.0",
+  "description": "MicroSom - Somnia Micro-Yield Aggregator & Social Pool",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network somnia-testnet",
+    "verify": "hardhat verify --network somnia-testnet",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd frontend && npm start",
+    "install:frontend": "cd frontend && npm install",
+    "setup": "npm install && npm run install:frontend"
+  },
+  "keywords": [
+    "defi",
+    "somnia",
+    "yield-farming",
+    "micro-finance",
+    "blockchain",
+    "ethereum",
+    "smart-contracts"
+  ],
+  "author": "MicroSom Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/test-helpers": "^0.5.16",
+    "chai": "^4.3.10",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "^6.8.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/MicroSom-Somnia-DeFi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/MicroSom-Somnia-DeFi/issues"
+  },
+  "homepage": "https://github.com/your-username/MicroSom-Somnia-DeFi#readme"
+}
